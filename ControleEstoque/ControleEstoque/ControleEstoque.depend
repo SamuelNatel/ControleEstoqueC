@@ -1,0 +1,46 @@
+# depslib dependency file v1.0
+1763658299 source:c:\users\samuel\desktop\trabalhos ufpr\s2\linguagem de programação s2\controleestoque\controleestoque\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1757426170 source:c:\users\samuel\desktop\trabalhos ufpr\s2\linguagem de programação s2\controleestoque\controleestoque\cjson.c
+	<string.h>
+	<stdio.h>
+	<math.h>
+	<stdlib.h>
+	<limits.h>
+	<ctype.h>
+	<float.h>
+	<locale.h>
+	"cJSON.h"
+
+1757426170 c:\users\samuel\desktop\trabalhos ufpr\s2\linguagem de programação s2\controleestoque\controleestoque\cjson.h
+	<stddef.h>
+
+1757426170 source:c:\users\samuel\desktop\trabalhos ufpr\s2\linguagem de programação s2\controleestoque\controleestoque\cjson.h
+	<stddef.h>
+
+1757426170 source:c:\users\samuel\desktop\trabalhos ufpr\projetos\estoque\controleestoque\controleestoque\cjson.c
+	<string.h>
+	<stdio.h>
+	<math.h>
+	<stdlib.h>
+	<limits.h>
+	<ctype.h>
+	<float.h>
+	<locale.h>
+	"cJSON.h"
+
+1757426170 c:\users\samuel\desktop\trabalhos ufpr\projetos\estoque\controleestoque\controleestoque\cjson.h
+	<stddef.h>
+
+1757426170 source:c:\users\samuel\desktop\trabalhos ufpr\projetos\estoque\controleestoque\controleestoque\cjson.h
+	<stddef.h>
+
+1763668009 source:c:\users\samuel\desktop\trabalhos ufpr\projetos\estoque\controleestoque\controleestoque\main.c
+	<locale.h>
+	<windows.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
